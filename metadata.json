@@ -1,0 +1,6 @@
+{
+  "name": "Hlasový průvodce masážemi",
+  "description": "Časovač a hlasový průvodce pro masážní rituály s možností hlasového ovládání pro bezdotykové masírování.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

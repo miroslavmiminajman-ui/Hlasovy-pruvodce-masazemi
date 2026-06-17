@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-spa-bg: #FAF9F5;
+  --color-spa-dark: #1E2E2A;
+  --color-spa-sage: #3A5F53;
+  --color-spa-soft: #EAF0EE;
+  --color-spa-cream: #FFFDF9;
+  --color-spa-gold: #C09A53;
+  --color-spa-accent: #D47A55;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-spa-bg);
+  color: var(--color-spa-dark);
+}
+
+/* Custom progress styling and pulsing animations for the massage guidance system */
+@keyframes smooth-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .85;
+    transform: scale(1.02);
+  }
+}
+
+.animate-safe-pulse {
+  animation: smooth-pulse 3s infinite ease-in-out;
+}
